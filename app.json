@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Tailor Shop",
+    "slug": "tailor-shop-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#6B9BD1"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tailorshop.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6B9BD1"
+      },
+      "package": "com.tailorshop.app"
+    },
+    "web": {}
+  }
+}
